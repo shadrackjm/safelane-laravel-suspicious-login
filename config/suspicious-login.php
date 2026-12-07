@@ -19,7 +19,7 @@ return [
      * Extend a preset to build your own. Use
      * SuspiciousLogin::determinePresetUsing() to choose per login.
      */
-    'preset' => DefaultPreset::class,
+    'preset' => \App\SuspiciousLogin\MyPreset::class,
 
     /*
      * The scores at which medium and high risk start. Presets can override
